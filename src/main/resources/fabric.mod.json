@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "killthem",
+  "version": "${version}",
+  "name": "Kill Them",
+  "description": "Shaky red action bar text when a nearby player pops a totem.",
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.killthem.KillThem"] },
+  "mixins": ["killthem.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
